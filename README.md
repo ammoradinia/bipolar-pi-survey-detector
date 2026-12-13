@@ -6,7 +6,7 @@ model for anomaly classification. One shared electronics unit drives two coil
 configurations: a one-person `0.6 × 0.6 m` frame and a two-person
 `1.5 × 1.5 m` frame.
 
-**Author:** Abdollah Moradinia
+**Author:** Ahoora
 
 **Status: design and simulation stage.** The system has been designed and
 simulated in four layers (see below); it has **not yet been built or tested
