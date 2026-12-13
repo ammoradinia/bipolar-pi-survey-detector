@@ -1,0 +1,168 @@
+{
+  "_note": "Single source of truth for the PI detector design. All simulations read this file. Units SI.",
+  "common": {
+    "ad8429_en_nV": 1.0,
+    "ad8429_eno_nV": 45.0,
+    "ad8429_gain": 50,
+    "bank_C_F": 0.02,
+    "battery_V": 25.6,
+    "buck_current_limit_A": 4.0,
+    "cable_ohm": 0.05,
+    "clamp_C_F": 2.2e-06,
+    "clamp_diode_Vf_V": 1.5,
+    "earth_field_T": 5e-05,
+    "gates_us": [
+      [
+        30,
+        39
+      ],
+      [
+        39,
+        50
+      ],
+      [
+        50,
+        65
+      ],
+      [
+        65,
+        85
+      ],
+      [
+        85,
+        109
+      ],
+      [
+        109,
+        142
+      ],
+      [
+        142,
+        184
+      ],
+      [
+        184,
+        238
+      ],
+      [
+        238,
+        308
+      ],
+      [
+        308,
+        400
+      ],
+      [
+        400,
+        518
+      ],
+      [
+        518,
+        671
+      ],
+      [
+        671,
+        869
+      ],
+      [
+        869,
+        1126
+      ],
+      [
+        1126,
+        1459
+      ],
+      [
+        1459,
+        1890
+      ],
+      [
+        1890,
+        2448
+      ],
+      [
+        2448,
+        3172
+      ],
+      [
+        3172,
+        4110
+      ],
+      [
+        4110,
+        5324
+      ],
+      [
+        5324,
+        6898
+      ],
+      [
+        6898,
+        8937
+      ],
+      [
+        8937,
+        11578
+      ],
+      [
+        11578,
+        15000
+      ]
+    ],
+    "half_period_s": 0.02,
+    "mosfet_Rds_ohm": 0.075,
+    "polarity": "alternating",
+    "pulse_s": 0.0025,
+    "series_diode_Rd_ohm": 0.06,
+    "series_diode_Vf0_V": 0.9,
+    "shunt_ohm": 0.01
+  },
+  "one_person": {
+    "I_peak_A": 6.0,
+    "clamp_bleed_ohm": 500000.0,
+    "coil_height_m": 0.12,
+    "rail_V": 10.0,
+    "rx_C_F": 2.2e-10,
+    "rx_L_H": 0.00088,
+    "rx_R_ohm": 2.8,
+    "rx_damp_ohm": 1000,
+    "rx_side_m": 0.2,
+    "rx_turns": 40,
+    "tx_L_H": 0.000771,
+    "tx_R_ohm": 1.0,
+    "tx_damp_ohm": 800,
+    "tx_node_C_F": 3e-10,
+    "tx_side_m": 0.6,
+    "tx_turns": 20
+  },
+  "targets": {
+    "bronze_plate_30cm": {
+      "diameter_m": 0.3,
+      "sigma_S_m": 7000000.0,
+      "thickness_m": 0.004
+    },
+    "cu_3kg_sphere": {
+      "radius_m": 0.043,
+      "sigma_S_m": 58000000.0,
+      "tau_s": 0.0137
+    }
+  },
+  "two_person": {
+    "I_peak_A": 15.0,
+    "clamp_bleed_ohm": 120000.0,
+    "coil_height_m": 0.2,
+    "rail_V": 17.0,
+    "rx_C_F": 2.2e-10,
+    "rx_L_H": 0.0012,
+    "rx_R_ohm": 4.2,
+    "rx_damp_ohm": 1200,
+    "rx_side_m": 0.4,
+    "rx_turns": 30,
+    "tx_L_H": 0.00054,
+    "tx_R_ohm": 0.6,
+    "tx_damp_ohm": 600,
+    "tx_node_C_F": 4e-10,
+    "tx_side_m": 1.5,
+    "tx_turns": 10
+  }
+}
